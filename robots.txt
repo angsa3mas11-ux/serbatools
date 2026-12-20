@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://angsa3mas11-ux.github.io/serbatools/sitemap.xml
