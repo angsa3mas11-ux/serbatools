@@ -3,946 +3,575 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b0b0d">
-<meta name="description" content="SERBATOOLS menyediakan berbagai tools online gratis untuk mengolah data, nomor HP, teks, CSV dan kebutuhan bisnis.">
-<title>SERBATOOLS — Professional Online Tools</title>
+
+<title>SERBATOOLS — Free Online Tools for Everyone</title>
+<meta name="description" content="SERBATOOLS menyediakan alat online gratis untuk format nomor HP, membersihkan data duplikat, mengolah teks, CSV, dan kalkulasi bisnis.">
+<meta name="keywords" content="free online tools, format nomor HP, hapus duplikat, text formatter, CSV tools, kalkulator online">
+<meta name="author" content="SERBATOOLS">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://angsa3mas11-ux.github.io/serbatools/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SERBATOOLS — Professional Online Tools">
+<meta property="og:description" content="All your digital tools in one place. Free, practical and easy to use.">
+<meta property="og:url" content="https://angsa3mas11-ux.github.io/serbatools/">
+<meta property="og:site_name" content="SERBATOOLS">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebSite",
+ "name":"SERBATOOLS",
+ "url":"https://angsa3mas11-ux.github.io/serbatools/",
+ "description":"Free online utilities for data, text, phone numbers and business calculations.",
+ "inLanguage":["id","en"]
+}
+</script>
 
 <style>
 :root{
-  --bg:#0b0b0d;
-  --surface:#121215;
-  --surface2:#18181c;
-  --surface3:#202024;
-  --gold:#c8a45d;
-  --gold2:#e0c27f;
-  --gold-soft:rgba(200,164,93,.12);
-  --text:#f3f0e9;
-  --muted:#99999e;
-  --border:#302b22;
-  --success:#63bd8b;
-  --danger:#df7777;
+ --bg:#0b0b0d;
+ --surface:#141416;
+ --surface2:#1b1b1e;
+ --gold:#c8a45d;
+ --gold2:#e0c27f;
+ --text:#f2efe8;
+ --muted:#a09da0;
+ --border:#383124;
+ --success:#69c493;
 }
-
 *{box-sizing:border-box}
-
 html{scroll-behavior:smooth}
-
 body{
-  margin:0;
-  background:var(--bg);
-  color:var(--text);
-  font-family:Inter,"Segoe UI",Arial,sans-serif;
-  font-size:14px;
+ margin:0;background:var(--bg);color:var(--text);
+ font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:14px;
 }
-
 button,input,textarea,select{font:inherit}
-
 button{cursor:pointer}
-
 header{
-  height:72px;
-  background:#09090b;
-  border-bottom:1px solid #29251d;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:0 6%;
-  position:sticky;
-  top:0;
-  z-index:20;
+ height:70px;background:#09090b;border-bottom:1px solid #30291e;
+ display:flex;align-items:center;justify-content:space-between;
+ padding:0 6%;position:sticky;top:0;z-index:10;
 }
-
-.logo{
-  font-size:24px;
-  font-weight:900;
-  letter-spacing:-1px;
-  color:#f4f1e9;
-}
-
+.logo{font-size:23px;font-weight:900;letter-spacing:-1px}
 .logo span{color:var(--gold)}
-
-.header-right{
-  display:flex;
-  align-items:center;
-  gap:25px;
+.nav{display:flex;align-items:center;gap:23px}
+.nav button{
+ background:none;border:0;color:#c5c0b5;font-size:12px
 }
-
-.header-right a{
-  text-decoration:none;
-  color:#b7b4ad;
-  font-size:12px;
-  transition:.2s;
+.nav button:hover{color:var(--gold2)}
+.lang{
+ border:1px solid #66532e!important;border-radius:5px;
+ padding:9px 13px!important;color:var(--gold2)!important;
 }
-
-.header-right a:hover{color:var(--gold2)}
-
-.header-tag{
-  border:1px solid #66522e;
-  color:var(--gold2);
-  padding:8px 12px;
-  border-radius:5px;
-  font-size:10px;
-  letter-spacing:1px;
-  font-weight:700;
-}
-
-main{
-  width:min(1160px,92%);
-  margin:auto;
-  min-height:75vh;
-}
-
+main{width:min(1160px,92%);margin:auto;min-height:75vh}
 .hero{
-  margin-top:36px;
-  padding:55px 48px;
-  border:1px solid #3b3221;
-  border-radius:12px;
-  background:
-    radial-gradient(ellipse at 90% 10%,rgba(200,164,93,.12),transparent 42%),
-    linear-gradient(120deg,#151517,#0d0d10);
+ margin-top:35px;padding:55px 45px;border:1px solid #413522;
+ border-radius:12px;
+ background:radial-gradient(ellipse at 90% 10%,#c8a45d20,transparent 45%),
+ linear-gradient(120deg,#171719,#0e0e11);
 }
-
-.eyebrow{
-  color:var(--gold2);
-  font-size:11px;
-  letter-spacing:2px;
-  font-weight:800;
-  margin-bottom:18px;
+.eyebrow{color:var(--gold2);font-size:10px;letter-spacing:2px;font-weight:800}
+h1{font-size:clamp(30px,4vw,45px);line-height:1.2;letter-spacing:-1px;margin:18px 0}
+h1 span{color:var(--gold2)}
+.hero p{color:#aaa6a0;line-height:1.8;max-width:610px}
+.search{position:relative;max-width:650px;margin-top:25px}
+.search input{
+ width:100%;height:52px;background:#1b1b1e;color:white;
+ border:1px solid #51452f;border-radius:6px;padding:0 16px 0 45px;
+ outline:none;
 }
-
-.hero h1{
-  font-size:clamp(30px,4vw,46px);
-  line-height:1.18;
-  letter-spacing:-1.5px;
-  margin:0;
-  max-width:680px;
-}
-
-.hero h1 span{color:var(--gold2)}
-
-.hero p{
-  color:#aaa8a2;
-  line-height:1.8;
-  max-width:590px;
-  margin:18px 0 25px;
-  font-size:14px;
-}
-
-.search-wrap{
-  max-width:650px;
-  position:relative;
-}
-
-.search-wrap input{
-  width:100%;
-  height:53px;
-  background:#1a1a1e;
-  color:white;
-  border:1px solid #48402e;
-  border-radius:7px;
-  padding:0 18px 0 48px;
-  outline:none;
-  transition:.2s;
-}
-
-.search-wrap input:focus{
-  border-color:var(--gold);
-  box-shadow:0 0 0 3px rgba(200,164,93,.09);
-}
-
-.search-icon{
-  position:absolute;
-  left:17px;
-  top:16px;
-  font-size:17px;
-  color:var(--gold);
-}
-
-.stats{
-  display:flex;
-  flex-wrap:wrap;
-  gap:35px;
-  margin-top:27px;
-}
-
-.stat strong{
-  display:block;
-  color:var(--gold2);
-  font-size:19px;
-}
-
-.stat small{
-  color:#85858a;
-  font-size:11px;
-  margin-top:5px;
-  display:block;
-}
-
-.section{
-  padding-top:42px;
-}
-
-.section-heading{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
-  margin-bottom:20px;
-}
-
-.section-heading h2{
-  margin:0;
-  font-size:21px;
-  letter-spacing:-.4px;
-}
-
-.section-heading p{
-  color:var(--muted);
-  font-size:12px;
-  margin:7px 0 0;
-}
-
-.section-count{
-  color:var(--gold2);
-  font-size:11px;
-  border:1px solid #51432b;
-  padding:8px 12px;
-  border-radius:5px;
-  white-space:nowrap;
-}
-
-.categories{
-  display:flex;
-  flex-wrap:wrap;
-  gap:9px;
-  margin-bottom:22px;
-}
-
+.search input:focus{border-color:var(--gold)}
+.search b{position:absolute;left:16px;top:16px;color:var(--gold)}
+.stats{display:flex;gap:35px;margin-top:27px;flex-wrap:wrap}
+.stat strong{display:block;color:var(--gold2);font-size:19px}
+.stat small{display:block;color:#888;margin-top:5px;font-size:10px}
+.section{padding-top:42px}
+.heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
+.heading h2{font-size:21px;margin:0}
+.heading p{color:var(--muted);font-size:12px}
+.count{border:1px solid #54452b;color:var(--gold2);padding:8px 12px;border-radius:5px;font-size:10px}
+.categories{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:20px}
 .cat{
-  background:#151518;
-  color:#aaa8a2;
-  border:1px solid #302d28;
-  padding:10px 17px;
-  border-radius:5px;
-  font-size:12px;
-  transition:.2s;
+ background:#171719;color:#aaa;border:1px solid #35312b;
+ padding:10px 16px;border-radius:5px;font-size:12px
 }
-
-.cat:hover,.cat.active{
-  background:var(--gold-soft);
-  border-color:var(--gold);
-  color:var(--gold2);
-}
-
-.grid{
-  display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:15px;
-}
-
+.cat.active,.cat:hover{color:var(--gold2);border-color:var(--gold);background:#c8a45d15}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
 .tool{
-  background:linear-gradient(145deg,#171719,#111114);
-  border:1px solid #302d27;
-  border-radius:9px;
-  padding:22px 20px;
-  min-height:205px;
-  transition:.25s;
-  display:flex;
-  flex-direction:column;
+ background:linear-gradient(145deg,#19191b,#111113);
+ border:1px solid #353027;border-radius:8px;padding:21px;
+ min-height:205px;display:flex;flex-direction:column;transition:.2s
 }
-
-.tool:hover{
-  transform:translateY(-4px);
-  border-color:#927444;
-  box-shadow:0 10px 30px rgba(0,0,0,.25);
-}
-
+.tool:hover{transform:translateY(-3px);border-color:#927444}
 .tool-icon{
-  width:43px;
-  height:43px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  background:rgba(200,164,93,.10);
-  border:1px solid rgba(200,164,93,.25);
-  border-radius:8px;
-  font-size:21px;
+ width:42px;height:42px;display:grid;place-items:center;
+ background:#c8a45d18;border:1px solid #c8a45d40;
+ border-radius:7px;color:var(--gold2);font-size:21px
 }
-
-.tool h3{
-  margin:17px 0 8px;
-  font-size:14px;
-  color:#eeeae2;
-}
-
-.tool p{
-  color:#929197;
-  font-size:12px;
-  line-height:1.6;
-  margin:0;
-  flex:1;
-}
-
-.tool button{
-  margin-top:18px;
-  border:0;
-  background:none;
-  color:var(--gold2);
-  padding:0;
-  text-align:left;
-  font-size:12px;
-  font-weight:700;
-}
-
-.tool button:hover{color:white}
-
-.empty{
-  grid-column:1/-1;
-  padding:40px;
-  text-align:center;
-  color:var(--muted);
-  border:1px dashed #48402e;
-  border-radius:9px;
-}
-
+.tool h3{font-size:14px;margin:16px 0 8px}
+.tool p{color:#99969a;font-size:12px;line-height:1.7;flex:1}
+.tool button{border:0;background:none;color:var(--gold2);font-weight:700;text-align:left;font-size:11px;padding:0;margin-top:15px}
 .panel{
-  display:none;
-  margin:35px 0 50px;
-  padding:30px;
-  border:1px solid #383124;
-  border-radius:10px;
-  background:linear-gradient(145deg,#171719,#101012);
+ display:none;margin:35px 0 50px;padding:30px;
+ border:1px solid #443923;border-radius:9px;background:#151517;
 }
-
-.back{
-  background:none;
-  border:0;
-  color:var(--gold2);
-  padding:0;
-  margin-bottom:28px;
-  font-size:12px;
+.back{background:none;border:0;color:var(--gold2);margin-bottom:25px;padding:0}
+.panel h2{font-size:25px;margin:0 0 10px}
+.desc{color:var(--muted);line-height:1.8}
+.label{display:block;color:#d5cbb7;font-size:12px;margin:18px 0 8px}
+textarea,.field{
+ width:100%;background:#0e0e11;color:white;
+ border:1px solid #403a30;border-radius:5px;padding:13px;
+ outline:none;
 }
-
-.panel h2{
-  margin:0 0 10px;
-  font-size:25px;
+textarea{min-height:150px;resize:vertical;line-height:1.6}
+textarea:focus,.field:focus{border-color:var(--gold)}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}
+.btn{
+ padding:11px 17px;border:1px solid var(--gold);
+ background:linear-gradient(120deg,#d8b875,#ae8a48);
+ color:#17120a;border-radius:5px;font-weight:800;font-size:11px
 }
-
-.panel-desc{
-  color:var(--muted);
-  line-height:1.7;
-  margin-bottom:24px;
-}
-
-.field-label{
-  display:block;
-  color:#c9c5bc;
-  font-size:12px;
-  font-weight:600;
-  margin:17px 0 8px;
-}
-
-textarea,input[type="number"],input[type="text"],select{
-  width:100%;
-  background:#0e0e11;
-  border:1px solid #38352e;
-  border-radius:6px;
-  color:#eee;
-  padding:13px 14px;
-  outline:none;
-}
-
-textarea{
-  min-height:165px;
-  resize:vertical;
-  line-height:1.6;
-}
-
-textarea:focus,input:focus,select:focus{
-  border-color:var(--gold);
-}
-
-input::placeholder,textarea::placeholder{
-  color:#68686e;
-}
-
-input[type="file"]{
-  width:100%;
-  padding:13px;
-  color:#aaa;
-  border:1px dashed #655333;
-  border-radius:6px;
-  background:#101013;
-}
-
-.actions{
-  display:flex;
-  flex-wrap:wrap;
-  gap:9px;
-  margin-top:16px;
-}
-
-.action{
-  background:linear-gradient(135deg,#d4b36f,#aa8746);
-  color:#17130b;
-  border:1px solid #d4b36f;
-  padding:12px 19px;
-  border-radius:5px;
-  font-size:12px;
-  font-weight:800;
-}
-
-.action:hover{filter:brightness(1.1)}
-
-.secondary{
-  background:#222226;
-  border-color:#464039;
-  color:#e2d5b8;
-}
-
-.danger{
-  background:#302020;
-  border-color:#674040;
-  color:#e7aaaa;
-}
-
-.result{
-  margin-top:22px;
-  padding:18px;
-  background:#0d0d10;
-  border:1px solid #403727;
-  border-radius:7px;
-}
-
-.result-head{
-  display:flex;
-  justify-content:space-between;
-  gap:12px;
-  align-items:center;
-  margin-bottom:13px;
-}
-
-.result-head strong{
-  color:var(--gold2);
-  font-size:12px;
-}
-
-.result-content{
-  color:#dedbd4;
-  font-family:Consolas,monospace;
-  font-size:13px;
-  white-space:pre-wrap;
-  overflow-wrap:anywhere;
-  line-height:1.8;
-  max-height:400px;
-  overflow:auto;
-}
-
-.result-actions{
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px;
-  margin-top:15px;
-}
-
-.result-actions button{
-  padding:9px 13px;
-  border:1px solid #5a4b31;
-  background:#1c1a16;
-  color:var(--gold2);
-  border-radius:5px;
-  font-size:11px;
-}
-
-.result-actions button:hover{background:#302719}
-
-.notice{
-  color:#aaa;
-  font-size:11px;
-  line-height:1.7;
-  margin-top:13px;
-}
-
-.live-counter{
-  color:var(--gold2);
-  font-size:12px;
-  margin-top:9px;
-}
-
+.btn.secondary{background:#252321;color:#e5d4b1;border-color:#4d4331}
+.result{margin-top:20px;background:#0c0c0e;border:1px solid #493d2a;padding:17px;border-radius:6px}
+.result strong{color:var(--gold2)}
+.output{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8;margin-top:15px;max-height:400px;overflow:auto;font-family:Consolas,monospace}
+.result button{margin:14px 8px 0 0;background:#211e18;color:var(--gold2);border:1px solid #5a4a30;padding:9px 13px;border-radius:4px}
+.notice{color:#969198;font-size:11px;line-height:1.8}
+.info-content{line-height:1.9;color:#c3bfc0}
+.info-content h3{color:var(--gold2);margin-top:25px}
+.info-content a{color:var(--gold2)}
 footer{
-  margin-top:70px;
-  border-top:1px solid #29251e;
-  padding:35px 5%;
-  text-align:center;
-  color:#85838a;
-  font-size:11px;
-  line-height:2;
+ margin-top:65px;border-top:1px solid #30291e;padding:35px 5%;
+ text-align:center;color:#89868a;font-size:11px;line-height:2
 }
-
 footer strong{color:var(--gold2)}
-
+.footer-links{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:15px 0}
+.footer-links button{background:none;border:0;color:#c7b68e;font-size:11px}
 .toast{
-  position:fixed;
-  bottom:25px;
-  left:50%;
-  transform:translateX(-50%) translateY(100px);
-  background:#24231f;
-  border:1px solid #76603a;
-  color:#f3e3bc;
-  padding:13px 20px;
-  border-radius:6px;
-  z-index:100;
-  opacity:0;
-  transition:.25s;
-  font-size:12px;
-  box-shadow:0 5px 25px #0008;
+ position:fixed;bottom:20px;left:50%;transform:translate(-50%,100px);
+ opacity:0;background:#24221e;border:1px solid #80663b;
+ padding:13px 20px;border-radius:5px;color:#f4dfb5;
+ transition:.25s;z-index:30
 }
-
-.toast.show{
-  opacity:1;
-  transform:translateX(-50%) translateY(0);
-}
-
-@media(max-width:950px){
-  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-}
-
+.toast.show{transform:translate(-50%,0);opacity:1}
+@media(max-width:950px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:700px){
-  header{padding:0 4%;height:64px}
-  .logo{font-size:21px}
-  .header-right a{display:none}
-  main{width:92%}
-  .hero{padding:34px 23px;margin-top:22px}
-  .hero h1{font-size:32px}
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .tool{padding:17px 14px;min-height:200px}
-  .panel{padding:20px 15px}
-  .stats{gap:20px}
+ header{padding:0 4%;height:62px}
+ .logo{font-size:20px}.nav{gap:8px}
+ .nav button{font-size:10px}
+ main{width:92%}
+ .hero{padding:35px 22px;margin-top:20px}
+ h1{font-size:32px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .tool{padding:16px;min-height:200px}
+ .panel{padding:20px 15px}
+ .stats{gap:20px}
 }
-
-@media(max-width:420px){
-  .grid{grid-template-columns:1fr}
-  .section-heading h2{font-size:18px}
+@media(max-width:430px){
+ .grid{grid-template-columns:1fr}
+ .nav button[data-nav]{display:none}
 }
 </style>
 </head>
 
 <body>
-
 <header>
+ <a href="#" onclick="home();return false;" style="text-decoration:none;color:inherit">
   <div class="logo">SERBA<span>TOOLS</span></div>
-  <div class="header-right">
-    <a href="#" onclick="goHome();return false;">Beranda</a>
-    <a href="#tools" onclick="goHome();">Semua Tools</a>
-    <div class="header-tag">PROFESSIONAL UTILITIES</div>
-  </div>
+ </a>
+ <nav class="nav">
+  <button data-nav onclick="home()" data-i18n="home">Beranda</button>
+  <button data-nav onclick="home();document.getElementById('tools').scrollIntoView()" data-i18n="allTools">Semua Tools</button>
+  <button class="lang" onclick="toggleLanguage()" id="langButton">EN</button>
+ </nav>
 </header>
 
 <main>
-
 <section class="hero" id="hero">
-  <div class="eyebrow">WELCOME TO SERBATOOLS</div>
-  <h1>Semua kebutuhan digital,<br><span>dalam satu platform.</span></h1>
-  <p>
-    Solusi praktis untuk mengolah data, nomor telepon,
-    dokumen dan kebutuhan bisnis. Cepat, sederhana,
-    dan dapat digunakan secara gratis.
-  </p>
-
-  <div class="search-wrap">
-    <span class="search-icon">⌕</span>
-    <input id="search" type="text"
-      placeholder="Cari tools yang kamu butuhkan..."
-      oninput="renderTools()">
-  </div>
-
-  <div class="stats">
-    <div class="stat">
-      <strong id="totalTools">08</strong>
-      <small>TOOLS TERSEDIA</small>
-    </div>
-    <div class="stat">
-      <strong>100%</strong>
-      <small>ONLINE UTILITIES</small>
-    </div>
-    <div class="stat">
-      <strong>FREE</strong>
-      <small>GRATIS DIGUNAKAN</small>
-    </div>
-  </div>
+ <div class="eyebrow">PROFESSIONAL ONLINE UTILITIES</div>
+ <h1 data-i18n="headline">Semua kebutuhan digital,<br><span>dalam satu platform.</span></h1>
+ <p data-i18n="intro">Solusi praktis untuk mengolah data, nomor telepon, dokumen dan kebutuhan bisnis. Cepat, sederhana, dan gratis digunakan.</p>
+ <div class="search">
+  <b>⌕</b>
+  <input id="search" placeholder="Cari tools yang kamu butuhkan..." oninput="renderTools()">
+ </div>
+ <div class="stats">
+  <div class="stat"><strong>08</strong><small data-i18n="stat1">TOOLS TERSEDIA</small></div>
+  <div class="stat"><strong>100%</strong><small data-i18n="stat2">ONLINE UTILITIES</small></div>
+  <div class="stat"><strong>FREE</strong><small data-i18n="stat3">GRATIS DIGUNAKAN</small></div>
+ </div>
 </section>
 
 <section class="section" id="tools">
-  <div class="section-heading">
-    <div>
-      <h2>Jelajahi Tools</h2>
-      <p>Pilih alat yang sesuai dengan kebutuhanmu.</p>
-    </div>
-    <div class="section-count" id="resultCount">08 TOOLS</div>
-  </div>
-
-  <div class="categories" id="categories"></div>
-  <div class="grid" id="grid"></div>
+ <div class="heading">
+  <div><h2 data-i18n="explore">Jelajahi Tools</h2><p data-i18n="exploreDesc">Pilih alat sesuai kebutuhanmu.</p></div>
+  <div class="count" id="count">08 TOOLS</div>
+ </div>
+ <div class="categories" id="categories"></div>
+ <div class="grid" id="grid"></div>
 </section>
 
 <section class="panel" id="panel">
-  <button class="back" onclick="closeTool()">← Kembali ke semua tools</button>
-  <div id="toolContent"></div>
+ <button class="back" onclick="closePanel()" data-i18n="back">← Kembali</button>
+ <div id="content"></div>
 </section>
-
 </main>
 
 <footer>
-  <strong>SERBATOOLS</strong><br>
-  Professional Online Utilities Platform<br>
-  © 2026 SERBATOOLS. All Rights Reserved.
+ <strong>SERBATOOLS</strong><br>
+ <span data-i18n="footerTag">Professional Online Utilities Platform</span>
+ <div class="footer-links">
+  <button onclick="openInfo('about')" data-i18n="about">Tentang Kami</button>
+  <button onclick="openInfo('privacy')" data-i18n="privacy">Kebijakan Privasi</button>
+  <button onclick="openInfo('terms')" data-i18n="terms">Ketentuan Layanan</button>
+  <button onclick="openInfo('disclaimer')" data-i18n="disclaimer">Disclaimer</button>
+  <button onclick="openInfo('contact')" data-i18n="contact">Kontak</button>
+ </div>
+ © 2026 SERBATOOLS. All Rights Reserved.
 </footer>
-
 <div class="toast" id="toast"></div>
 
 <script>
-"use strict";
+const BASE="https://angsa3mas11-ux.github.io/serbatools/";
+let language="id",active="Semua",currentOutput="",currentFilename="hasil.txt";
+
+const translations={
+ id:{
+  home:"Beranda",allTools:"Semua Tools",
+  headline:'Semua kebutuhan digital,<br><span>dalam satu platform.</span>',
+  intro:"Solusi praktis untuk mengolah data, nomor telepon, dokumen dan kebutuhan bisnis. Cepat, sederhana, dan gratis digunakan.",
+  stat1:"TOOLS TERSEDIA",stat2:"ONLINE UTILITIES",stat3:"GRATIS DIGUNAKAN",
+  explore:"Jelajahi Tools",exploreDesc:"Pilih alat sesuai kebutuhanmu.",
+  search:"Cari tools yang kamu butuhkan...",back:"← Kembali ke semua tools",
+  footerTag:"Professional Online Utilities Platform",
+  about:"Tentang Kami",privacy:"Kebijakan Privasi",terms:"Ketentuan Layanan",
+  disclaimer:"Disclaimer",contact:"Kontak",
+  cats:["Semua","Phone","Data","Text","Calculator"],
+  open:"BUKA TOOLS →",count:"TOOLS",
+  names:["Format Nomor HP","Hapus Data Duplikat","Pemisah Daftar","Text Formatter","Penghitung Kata","Kalkulator Keuntungan","Kalkulator Persentase","Pengolah CSV"],
+  desc:[
+   "Mengubah format nomor telepon Indonesia.",
+   "Membersihkan data yang berulang.",
+   "Membagi daftar menjadi beberapa bagian.",
+   "Mengubah huruf besar, kecil dan format judul.",
+   "Menghitung kata, karakter dan baris.",
+   "Menghitung laba, kerugian dan margin bisnis.",
+   "Menghitung persentase dengan cepat.",
+   "Membaca dan membersihkan data CSV."
+  ]
+ },
+ en:{
+  home:"Home",allTools:"All Tools",
+  headline:'All your digital needs,<br><span>in one platform.</span>',
+  intro:"Practical tools for processing data, phone numbers, text and business calculations. Fast, simple and free to use.",
+  stat1:"AVAILABLE TOOLS",stat2:"ONLINE UTILITIES",stat3:"FREE TO USE",
+  explore:"Explore Tools",exploreDesc:"Choose the tool you need.",
+  search:"Search for a tool...",back:"← Back to all tools",
+  footerTag:"Professional Online Utilities Platform",
+  about:"About Us",privacy:"Privacy Policy",terms:"Terms of Service",
+  disclaimer:"Disclaimer",contact:"Contact",
+  cats:["All","Phone","Data","Text","Calculator"],
+  open:"OPEN TOOL →",count:"TOOLS",
+  names:["Phone Number Formatter","Remove Duplicates","List Splitter","Text Formatter","Word Counter","Profit Calculator","Percentage Calculator","CSV Processor"],
+  desc:[
+   "Convert Indonesian phone numbers into international format.",
+   "Automatically remove repeated data.",
+   "Divide a list into multiple sections.",
+   "Change uppercase, lowercase and title case.",
+   "Count words, characters and lines.",
+   "Calculate business profit, loss and margin.",
+   "Calculate percentages quickly.",
+   "Read and process CSV data."
+  ]
+ }
+};
 
 const tools=[
- {id:"phone",name:"Format Nomor HP",desc:"Mengubah format nomor telepon Indonesia menjadi format internasional.",icon:"📱",cat:"Phone"},
- {id:"duplicate",name:"Hapus Data Duplikat",desc:"Membersihkan data berulang secara otomatis.",icon:"✦",cat:"Data"},
- {id:"split",name:"Pemisah Daftar",desc:"Membagi daftar data menjadi beberapa bagian.",icon:"✂️",cat:"Data"},
- {id:"uppercase",name:"Text Formatter",desc:"Mengubah huruf besar, kecil dan format judul.",icon:"Aa",cat:"Text"},
- {id:"counter",name:"Penghitung Kata",desc:"Menghitung jumlah kata, karakter dan baris.",icon:"▤",cat:"Text"},
- {id:"profit",name:"Kalkulator Keuntungan",desc:"Menghitung laba, kerugian dan margin bisnis.",icon:"◈",cat:"Calculator"},
- {id:"percent",name:"Kalkulator Persentase",desc:"Menghitung nilai persentase secara praktis.",icon:"％",cat:"Calculator"},
- {id:"csv",name:"Pengolah CSV",desc:"Membaca, melihat dan mengunduh data CSV.",icon:"▦",cat:"Data"}
+ {id:"phone",icon:"📱",cat:"Phone"},
+ {id:"duplicate",icon:"✦",cat:"Data"},
+ {id:"split",icon:"✂",cat:"Data"},
+ {id:"uppercase",icon:"Aa",cat:"Text"},
+ {id:"counter",icon:"▤",cat:"Text"},
+ {id:"profit",icon:"◈",cat:"Calculator"},
+ {id:"percent",icon:"％",cat:"Calculator"},
+ {id:"csv",icon:"▦",cat:"Data"}
 ];
 
-const categories=["Semua","Phone","Data","Text","Calculator"];
-let active="Semua";
-let currentOutput="";
-let currentFilename="hasil-serbatools.txt";
-
-const grid=document.getElementById("grid");
-const panel=document.getElementById("panel");
-const content=document.getElementById("toolContent");
-
+function tr(k){return translations[language][k]||k}
+function toggleLanguage(){
+ language=language==="id"?"en":"id";
+ document.documentElement.lang=language;
+ document.getElementById("langButton").textContent=language==="id"?"EN":"ID";
+ document.querySelectorAll("[data-i18n]").forEach(el=>{
+  const k=el.dataset.i18n;
+  if(tr(k))el.innerHTML=tr(k);
+ });
+ document.getElementById("search").placeholder=tr("search");
+ renderCategories();renderTools();
+}
 function renderCategories(){
- document.getElementById("categories").innerHTML=categories.map(c=>
- `<button class="cat ${active===c?"active":""}" onclick="setCategory('${c}')">${c==="Semua"?"Semua Tools":c}</button>`
+ document.getElementById("categories").innerHTML=tr("cats").map((c,i)=>
+ `<button class="cat ${active===["Semua","Phone","Data","Text","Calculator"][i]?"active":""}" onclick="setCategory('${["Semua","Phone","Data","Text","Calculator"][i]}')">${c}</button>`
  ).join("");
 }
-
-function setCategory(c){
- active=c;
- renderCategories();
- renderTools();
-}
-
+function setCategory(c){active=c;renderCategories();renderTools()}
 function renderTools(){
  const q=document.getElementById("search").value.toLowerCase().trim();
-
- const filtered=tools.filter(t=>
-  (active==="Semua"||t.cat===active)&&
-  (t.name.toLowerCase().includes(q)||
-   t.desc.toLowerCase().includes(q)||
-   t.cat.toLowerCase().includes(q))
+ const filtered=tools.map((t,i)=>({...t,i})).filter(t=>
+ (active==="Semua"||active===t.cat)&&
+ (tr("names")[t.i].toLowerCase().includes(q)||
+ tr("desc")[t.i].toLowerCase().includes(q))
  );
-
- document.getElementById("resultCount").textContent=
- String(filtered.length).padStart(2,"0")+" TOOLS";
-
- grid.innerHTML=filtered.length?filtered.map(t=>`
+ document.getElementById("count").textContent=String(filtered.length).padStart(2,"0")+" "+tr("count");
+ document.getElementById("grid").innerHTML=filtered.length?filtered.map(t=>`
  <article class="tool">
-  <div class="tool-icon">${t.icon}</div>
-  <h3>${t.name}</h3>
-  <p>${t.desc}</p>
-  <button onclick="openTool('${t.id}')">BUKA TOOLS →</button>
- </article>`).join(""):`<div class="empty">Tidak ada tools yang ditemukan.</div>`;
+ <div class="tool-icon">${t.icon}</div>
+ <h3>${tr("names")[t.i]}</h3><p>${tr("desc")[t.i]}</p>
+ <button onclick="openTool('${t.id}')">${tr("open")}</button>
+ </article>`).join(""):`<div style="grid-column:1/-1;padding:35px;color:#aaa">No tools found.</div>`;
 }
-
-function goHome(){
- closeTool();
- document.getElementById("hero").scrollIntoView({behavior:"smooth"});
+function home(){
+ closePanel();document.getElementById("hero").scrollIntoView({behavior:"smooth"});
 }
-
-function closeTool(){
- panel.style.display="none";
+function closePanel(){
+ document.getElementById("panel").style.display="none";
  document.getElementById("hero").style.display="block";
  document.getElementById("tools").style.display="block";
- window.scrollTo({top:0,behavior:"smooth"});
 }
-
-function field(label,id,placeholder,type="text"){
- return `<label class="field-label" for="${id}">${label}</label>
- <input id="${id}" type="${type}" placeholder="${placeholder}">`;
-}
-
 function area(label,id,placeholder){
- return `<label class="field-label" for="${id}">${label}</label>
- <textarea id="${id}" placeholder="${placeholder}"></textarea>`;
+ return `<label class="label" for="${id}">${label}</label><textarea id="${id}" placeholder="${placeholder}"></textarea>`;
 }
-
-function button(label,fn,cls="action"){
- return `<button class="${cls}" onclick="${fn}">${label}</button>`;
+function field(label,id,placeholder,type="number"){
+ return `<label class="label" for="${id}">${label}</label><input class="field" id="${id}" type="${type}" placeholder="${placeholder}">`;
 }
-
+function action(label,fn,secondary=false){
+ return `<button class="btn ${secondary?"secondary":""}" onclick="${fn}">${label}</button>`;
+}
 function openTool(id){
- const t=tools.find(x=>x.id===id);
- if(!t)return;
-
+ const t=tools.find(x=>x.id===id),idx=tools.indexOf(t);
  document.getElementById("hero").style.display="none";
  document.getElementById("tools").style.display="none";
+ const panel=document.getElementById("panel");
  panel.style.display="block";
-
- let html=`<h2>${t.icon} ${t.name}</h2>
- <p class="panel-desc">${t.desc}</p>`;
-
+ let html=`<h2>${t.icon} ${tr("names")[idx]}</h2><p class="desc">${tr("desc")[idx]}</p>`;
  if(id==="phone"){
-  html+=area("DAFTAR NOMOR TELEPON","input","Masukkan nomor, satu nomor per baris...");
-  html+=`<p class="notice">Format keluaran: 62xxxxxxxxxx. Nomor yang sudah menggunakan 62 akan tetap dipertahankan.</p>`;
-  html+=button("PROSES NOMOR","process('phone')");
+  html+=area("DAFTAR NOMOR / PHONE NUMBERS","input","Satu nomor per baris...");
+  html+=`<p class="notice">Nomor Indonesia dikonversi ke format 62. Pastikan data input benar.</p>`;
+  html+=action("PROSES / PROCESS","process('phone')");
  }
-
  if(id==="duplicate"){
-  html+=area("DATA YANG AKAN DIBERSIHKAN","input","Masukkan data, satu baris per data...");
-  html+=button("HAPUS DUPLIKAT","process('duplicate')");
+  html+=area("DAFTAR DATA / DATA LIST","input","Satu data per baris...");
+  html+=action("HAPUS DUPLIKAT / REMOVE","process('duplicate')");
  }
-
  if(id==="split"){
-  html+=area("DAFTAR DATA","input","Masukkan daftar data...");
-  html+=field("JUMLAH DATA PER BAGIAN","amount","Contoh: 100","number");
-  html+=button("PISAHKAN DATA","process('split')");
+  html+=area("DAFTAR DATA / DATA LIST","input","Masukkan data...");
+  html+=field("JUMLAH PER BAGIAN / ITEMS PER PART","amount","100");
+  html+=action("PISAHKAN / SPLIT","process('split')");
  }
-
  if(id==="uppercase"){
-  html+=area("TEKS INPUT","input","Masukkan teks yang ingin diubah...");
-  html+=button("HURUF BESAR","process('upper')");
-  html+=button("huruf kecil","process('lower')","action secondary");
-  html+=button("Title Case","process('title')","action secondary");
+  html+=area("TEKS / TEXT","input","Masukkan teks...");
+  html+=action("UPPERCASE","process('upper')");
+  html+=action("lowercase","process('lower')",true);
+  html+=action("Title Case","process('title')",true);
  }
-
  if(id==="counter"){
-  html+=area("MASUKKAN TEKS","input","Mulai mengetik atau tempel teks di sini...");
-  html+=`<div id="liveCounter" class="live-counter">0 kata · 0 karakter · 0 baris</div>`;
+  html+=area("TEKS / TEXT","input","Ketik atau tempel teks...");
+  html+=`<div id="liveCounter" class="notice">0 kata · 0 karakter · 0 baris</div>`;
  }
-
  if(id==="profit"){
-  html+=field("MODAL / HARGA BELI (RP)","capital","Contoh: 100000","number");
-  html+=field("HARGA JUAL (RP)","selling","Contoh: 150000","number");
-  html+=button("HITUNG KEUNTUNGAN","process('profit')");
+  html+=field("MODAL / COST (IDR)","capital","100000");
+  html+=field("HARGA JUAL / SELLING PRICE (IDR)","selling","150000");
+  html+=action("HITUNG / CALCULATE","process('profit')");
  }
-
  if(id==="percent"){
-  html+=field("NILAI DASAR","value","Masukkan nilai","number");
-  html+=field("PERSENTASE (%)","percentage","Masukkan persentase","number");
-  html+=button("HITUNG PERSENTASE","process('percent')");
+  html+=field("NILAI DASAR / BASE VALUE","value","100");
+  html+=field("PERSENTASE / PERCENTAGE (%)","percentage","10");
+  html+=action("HITUNG / CALCULATE","process('percent')");
  }
-
  if(id==="csv"){
-  html+=`<label class="field-label" for="file">PILIH FILE CSV</label>
-  <input id="file" type="file" accept=".csv,text/csv">
-  <p class="notice">File dibaca langsung di browser. File asli tidak diunggah ke server.</p>`;
-  html+=button("BACA FILE CSV","process('csv')");
+  html+=`<label class="label">PILIH FILE CSV / SELECT CSV</label><input class="field" id="file" type="file" accept=".csv,text/csv">
+  <p class="notice">File diproses secara lokal di browser. / Files are processed locally in your browser.</p>`;
+  html+=action("BACA CSV / READ CSV","process('csv')");
  }
-
  html+=`<div id="result"></div>`;
- content.innerHTML=html;
-
- if(id==="counter"){
-  document.getElementById("input").addEventListener("input",updateCounter);
- }
-
+ document.getElementById("content").innerHTML=html;
+ if(id==="counter")document.getElementById("input").addEventListener("input",updateCounter);
  window.scrollTo({top:0,behavior:"smooth"});
 }
-
-function showToast(message){
- const el=document.getElementById("toast");
- el.textContent=message;
- el.classList.add("show");
- clearTimeout(window.toastTimer);
- window.toastTimer=setTimeout(()=>el.classList.remove("show"),2500);
+function toast(msg){
+ const el=document.getElementById("toast");el.textContent=msg;el.classList.add("show");
+ clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.remove("show"),2400);
 }
-
-function showResult(value,filename="hasil-serbatools.txt"){
- currentOutput=String(value);
- currentFilename=filename;
-
- document.getElementById("result").innerHTML=`
- <div class="result">
-  <div class="result-head">
-   <strong>HASIL PEMROSESAN</strong>
-   <span style="color:#aaa;font-size:11px">SELESAI</span>
-  </div>
-  <div class="result-content" id="output"></div>
-  <div class="result-actions">
-   <button onclick="copyResult()">SALIN HASIL</button>
-   <button onclick="downloadResult()">UNDUH TXT</button>
-  </div>
- </div>`;
-
- document.getElementById("output").textContent=currentOutput;
-}
-
-function getLines(value){
- return value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
-}
-
-function normalizePhone(number){
- let d=number.trim().replace(/\D/g,"");
- if(!d)return "";
-
+function lines(v){return v.split(/\r?\n/).map(x=>x.trim()).filter(Boolean)}
+function normalizePhone(v){
+ let d=v.replace(/\D/g,"");if(!d)return "";
  if(d.startsWith("0062"))d=d.slice(2);
  if(d.startsWith("62"))return d;
  if(d.startsWith("0"))return "62"+d.slice(1);
  return "62"+d;
 }
-
+function showResult(value,filename="hasil.txt"){
+ currentOutput=String(value);currentFilename=filename;
+ const r=document.getElementById("result");
+ r.innerHTML=`<div class="result"><strong>HASIL / RESULT</strong>
+ <div class="output" id="output"></div>
+ <button onclick="copyResult()">SALIN / COPY</button>
+ <button onclick="downloadResult()">UNDUH TXT / DOWNLOAD</button></div>`;
+ document.getElementById("output").textContent=currentOutput;
+}
 function process(type){
- const input=document.getElementById("input");
- const value=input?input.value:"";
- let output="";
-
+ const v=document.getElementById("input")?.value||"";
+ let out="";
+ if(["phone","duplicate","split","upper","lower","title"].includes(type)&&!v.trim()){
+  toast("Masukkan data terlebih dahulu.");return;
+ }
  if(type==="phone"){
-  const lines=getLines(value);
-  output=lines.map(normalizePhone).filter(Boolean).join("\n");
-  if(!output){showToast("Masukkan nomor terlebih dahulu.");return;}
-  showResult(output,"nomor-telepon.txt");
+  out=lines(v).map(normalizePhone).filter(Boolean).join("\n");
+  if(!out){toast("Nomor tidak valid.");return}
+  showResult(out,"nomor-telepon.txt");
  }
-
  if(type==="duplicate"){
-  const lines=getLines(value);
-  const seen=new Set();
-  const unique=lines.filter(x=>{
-   const key=x.toLocaleLowerCase();
-   if(seen.has(key))return false;
-   seen.add(key);
-   return true;
-  });
-  output=unique.join("\n");
-  showResult(
-   `Total data awal: ${lines.length}\nData unik: ${unique.length}\nDuplikat dihapus: ${lines.length-unique.length}\n\n${output}`,
-   "data-bersih.txt"
-  );
+  const a=lines(v),seen=new Set();
+  const unique=a.filter(x=>{let k=x.toLocaleLowerCase();if(seen.has(k))return false;seen.add(k);return true});
+  showResult(`Data awal: ${a.length}\nData unik: ${unique.length}\nDuplikat dihapus: ${a.length-unique.length}\n\n${unique.join("\n")}`,"data-bersih.txt");
  }
-
  if(type==="split"){
   const n=Number(document.getElementById("amount").value);
-  if(!Number.isInteger(n)||n<1){
-   showToast("Masukkan jumlah data yang valid.");return;
-  }
-  const lines=getLines(value);
-  if(!lines.length){showToast("Masukkan data terlebih dahulu.");return;}
-
-  const parts=[];
-  for(let i=0;i<lines.length;i+=n){
-   parts.push(`BAGIAN ${parts.length+1}\n${lines.slice(i,i+n).join("\n")}`);
-  }
+  if(!Number.isInteger(n)||n<1){toast("Jumlah per bagian tidak valid.");return}
+  const a=lines(v),parts=[];
+  for(let i=0;i<a.length;i+=n)parts.push("BAGIAN "+(parts.length+1)+"\n"+a.slice(i,i+n).join("\n"));
   showResult(parts.join("\n\n"),"data-terpisah.txt");
  }
-
- if(type==="upper"){
-  if(!value.trim()){showToast("Masukkan teks terlebih dahulu.");return;}
-  showResult(value.toUpperCase());
- }
-
- if(type==="lower"){
-  if(!value.trim()){showToast("Masukkan teks terlebih dahulu.");return;}
-  showResult(value.toLowerCase());
- }
-
- if(type==="title"){
-  if(!value.trim()){showToast("Masukkan teks terlebih dahulu.");return;}
-  showResult(value.toLowerCase().replace(/\b\p{L}/gu,c=>c.toUpperCase()));
- }
-
+ if(type==="upper")showResult(v.toUpperCase());
+ if(type==="lower")showResult(v.toLowerCase());
+ if(type==="title")showResult(v.toLowerCase().replace(/\b\p{L}/gu,c=>c.toUpperCase()));
  if(type==="profit"){
-  const a=document.getElementById("capital").value;
-  const b=document.getElementById("selling").value;
-  if(a===""||b===""){showToast("Lengkapi kedua nilai.");return;}
-  const capital=Number(a),selling=Number(b);
-  if(!Number.isFinite(capital)||!Number.isFinite(selling)||capital<0||selling<0){
-   showToast("Masukkan angka yang valid.");return;
-  }
-  const diff=selling-capital;
-  const margin=selling>0?(diff/selling)*100:0;
-  const roi=capital>0?(diff/capital)*100:0;
-  output=`Modal: Rp ${capital.toLocaleString("id-ID")}\nHarga jual: Rp ${selling.toLocaleString("id-ID")}\n${diff>=0?"Keuntungan":"Kerugian"}: Rp ${Math.abs(diff).toLocaleString("id-ID")}\nMargin: ${margin.toFixed(2)}%\nROI: ${roi.toFixed(2)}%`;
-  showResult(output);
- }
-
- if(type==="percent"){
-  const a=document.getElementById("value").value;
-  const b=document.getElementById("percentage").value;
-  if(a===""||b===""){showToast("Lengkapi semua nilai.");return;}
+  const a=document.getElementById("capital").value,b=document.getElementById("selling").value;
+  if(a===""||b===""){toast("Lengkapi nilai.");return}
   const x=Number(a),y=Number(b);
-  if(!Number.isFinite(x)||!Number.isFinite(y)){
-   showToast("Masukkan angka yang valid.");return;
-  }
+  if(!Number.isFinite(x)||!Number.isFinite(y)||x<0||y<0){toast("Nilai tidak valid.");return}
+  const p=y-x;
+  showResult(`Modal: Rp ${x.toLocaleString("id-ID")}\nHarga jual: Rp ${y.toLocaleString("id-ID")}\n${p>=0?"Keuntungan":"Kerugian"}: Rp ${Math.abs(p).toLocaleString("id-ID")}\nMargin: ${(y?p/y*100:0).toFixed(2)}%\nROI: ${(x?p/x*100:0).toFixed(2)}%`);
+ }
+ if(type==="percent"){
+  const a=document.getElementById("value").value,b=document.getElementById("percentage").value;
+  if(a===""||b===""){toast("Lengkapi nilai.");return}
+  const x=Number(a),y=Number(b);
+  if(!Number.isFinite(x)||!Number.isFinite(y)){toast("Nilai tidak valid.");return}
   showResult(`${y}% dari ${x} = ${(x*y/100).toLocaleString("id-ID")}`);
  }
-
  if(type==="csv"){
   const file=document.getElementById("file").files[0];
-  if(!file){showToast("Pilih file CSV terlebih dahulu.");return;}
-  if(file.size>10*1024*1024){
-   showToast("Ukuran file maksimal 10 MB.");return;
-  }
+  if(!file){toast("Pilih file CSV.");return}
+  if(file.size>10*1024*1024){toast("Maksimum ukuran file 10 MB.");return}
   const reader=new FileReader();
-  reader.onload=()=>{
-   const text=String(reader.result||"").replace(/^\uFEFF/,"");
-   showResult(text,"hasil-"+file.name.replace(/\.csv$/i,"")+".txt");
-  };
-  reader.onerror=()=>showToast("Gagal membaca file.");
+  reader.onload=()=>showResult(String(reader.result||"").replace(/^\uFEFF/,""),"hasil-"+file.name.replace(/\.csv$/i,"")+".txt");
+  reader.onerror=()=>toast("Gagal membaca file.");
   reader.readAsText(file);
  }
 }
-
-function updateCounter(){
- const value=document.getElementById("input").value;
- const words=value.trim()?value.trim().split(/\s+/).length:0;
- const chars=value.length;
- const lines=value?value.split(/\r?\n/).length:0;
-
- document.getElementById("liveCounter").textContent=
- `${words.toLocaleString("id-ID")} kata · ${chars.toLocaleString("id-ID")} karakter · ${lines.toLocaleString("id-ID")} baris`;
-}
-
 async function copyResult(){
- try{
-  await navigator.clipboard.writeText(currentOutput);
-  showToast("Hasil berhasil disalin!");
- }catch(e){
-  const ta=document.createElement("textarea");
-  ta.value=currentOutput;
-  document.body.appendChild(ta);
-  ta.select();
-  try{
-   document.execCommand("copy");
-   showToast("Hasil berhasil disalin!");
-  }catch(err){
-   showToast("Gagal menyalin. Silakan salin manual.");
-  }
-  ta.remove();
+ try{await navigator.clipboard.writeText(currentOutput);toast("Berhasil disalin!")}
+ catch(e){
+  const a=document.createElement("textarea");a.value=currentOutput;document.body.appendChild(a);a.select();
+  try{document.execCommand("copy");toast("Berhasil disalin!")}catch(x){toast("Salin manual dari hasil.")}
+  a.remove();
  }
 }
-
 function downloadResult(){
  const blob=new Blob([currentOutput],{type:"text/plain;charset=utf-8"});
- const url=URL.createObjectURL(blob);
- const a=document.createElement("a");
- a.href=url;
- a.download=currentFilename;
- document.body.appendChild(a);
- a.click();
- a.remove();
- URL.revokeObjectURL(url);
- showToast("File berhasil diunduh.");
+ const url=URL.createObjectURL(blob),a=document.createElement("a");
+ a.href=url;a.download=currentFilename;a.click();URL.revokeObjectURL(url);
+}
+function updateCounter(){
+ const v=document.getElementById("input").value;
+ const words=v.trim()?v.trim().split(/\s+/).length:0;
+ document.getElementById("liveCounter").textContent=
+ `${words} kata · ${v.length} karakter · ${v?v.split(/\r?\n/).length:0} baris`;
 }
 
-document.getElementById("totalTools").textContent=
- String(tools.length).padStart(2,"0");
-
-renderCategories();
-renderTools();
+/* Halaman informasi */
+const info={
+ about:{
+  id:["Tentang SERBATOOLS",
+  `<p>SERBATOOLS adalah platform utilitas digital yang dirancang untuk membantu pengguna menyelesaikan pekerjaan sehari-hari secara lebih praktis.</p>
+  <h3>Misi Kami</h3><p>Menyediakan alat digital yang sederhana, mudah digunakan, dan dapat diakses tanpa biaya untuk kebutuhan pengolahan teks, data, nomor telepon dan perhitungan bisnis.</p>
+  <h3>Prinsip Kami</h3><p>Kemudahan penggunaan, transparansi, keamanan data dan peningkatan layanan secara bertahap.</p>`],
+  en:["About SERBATOOLS",
+  `<p>SERBATOOLS is a digital utility platform designed to help people complete everyday tasks more efficiently.</p>
+  <h3>Our Mission</h3><p>To provide simple, accessible and free tools for text, data, phone number and business calculations.</p>
+  <h3>Our Principles</h3><p>Ease of use, transparency, data awareness and continuous improvement.</p>`]
+ },
+ privacy:{
+  id:["Kebijakan Privasi",
+  `<p>Kebijakan ini menjelaskan bagaimana SERBATOOLS menangani informasi ketika kamu menggunakan website.</p>
+  <h3>Pengolahan Data</h3><p>Fungsi pengolah nomor, teks, kalkulator dan CSV yang tersedia saat ini berjalan di browser pengguna. Isi yang diproses oleh alat tersebut tidak sengaja dikirim ke server SERBATOOLS.</p>
+  <h3>Data Teknis</h3><p>Penyedia hosting dapat memproses informasi teknis seperti alamat IP, browser, dan log permintaan sesuai kebijakan mereka.</p>
+  <h3>Cookies dan Iklan</h3><p>SERBATOOLS belum memasang Google AdSense. Jika layanan analitik atau iklan pihak ketiga ditambahkan, kebijakan ini akan diperbarui untuk menjelaskan penggunaan cookies, identifikasi iklan dan pilihan pengguna.</p>
+  <h3>Layanan Pihak Ketiga</h3><p>Website di-host melalui GitHub Pages. Penggunaan hosting tunduk pada kebijakan dan ketentuan GitHub.</p>
+  <h3>Kontak</h3><p>Untuk pertanyaan privasi, hubungi pengelola melalui alamat email yang dicantumkan pada halaman Kontak.</p>
+  <p><small>Terakhir diperbarui: 20 Desember 2026.</small></p>`],
+  en:["Privacy Policy",
+  `<p>This policy explains how SERBATOOLS handles information when you use this website.</p>
+  <h3>Data Processing</h3><p>The phone, text, calculator and CSV tools currently run in your browser. Data processed by these tools is not intentionally sent to SERBATOOLS servers.</p>
+  <h3>Technical Data</h3><p>The hosting provider may process technical information such as IP addresses, browser details and request logs under its own policies.</p>
+  <h3>Cookies and Advertising</h3><p>Google AdSense is not currently installed. If analytics or third-party advertising is introduced, this policy will be updated to explain cookies, advertising identifiers and user choices.</p>
+  <h3>Third-Party Services</h3><p>This website is hosted using GitHub Pages. Hosting is subject to GitHub's terms and policies.</p>
+  <h3>Contact</h3><p>For privacy questions, contact the website operator using the email address on the Contact page.</p>
+  <p><small>Last updated: December 20, 2026.</small></p>`]
+ },
+ terms:{
+  id:["Ketentuan Layanan",
+  `<p>Dengan menggunakan SERBATOOLS, kamu dianggap telah membaca dan memahami ketentuan berikut.</p>
+  <h3>Penggunaan</h3><p>Tools disediakan untuk penggunaan yang sah dan bertanggung jawab. Pengguna bertanggung jawab atas data yang dimasukkan dan hasil yang digunakan.</p>
+  <h3>Akurasi</h3><p>Hasil pengolahan merupakan bantuan praktis dan perlu diperiksa kembali sebelum digunakan untuk keputusan penting.</p>
+  <h3>Ketersediaan</h3><p>Kami berupaya menjaga layanan tetap tersedia, tetapi tidak menjamin website selalu bebas gangguan atau kesalahan.</p>
+  <h3>Perubahan</h3><p>Fitur dan ketentuan dapat diperbarui sewaktu-waktu.</p>`],
+  en:["Terms of Service",
+  `<p>By using SERBATOOLS, you agree to the following terms.</p>
+  <h3>Usage</h3><p>Tools are provided for lawful and responsible use. Users are responsible for the data they enter and how they use the results.</p>
+  <h3>Accuracy</h3><p>Results are practical assistance and should be checked before being used for important decisions.</p>
+  <h3>Availability</h3><p>We aim to keep the service available but cannot guarantee uninterrupted or error-free operation.</p>
+  <h3>Changes</h3><p>Features and terms may be updated from time to time.</p>`]
+ },
+ disclaimer:{
+  id:["Disclaimer",
+  `<p>SERBATOOLS disediakan sebagaimana adanya untuk membantu pekerjaan digital sehari-hari.</p>
+  <h3>Bukan Pengganti Verifikasi</h3><p>Format nomor telepon tidak membuktikan bahwa nomor aktif, dimiliki seseorang, atau terdaftar pada layanan tertentu.</p>
+  <h3>Perhitungan</h3><p>Kalkulator memberikan hasil matematis berdasarkan angka yang dimasukkan pengguna dan bukan nasihat keuangan atau bisnis.</p>
+  <h3>File</h3><p>Selalu simpan salinan cadangan file sebelum melakukan pengolahan data penting.</p>`],
+  en:["Disclaimer",
+  `<p>SERBATOOLS is provided as-is to assist with everyday digital tasks.</p>
+  <h3>Verification</h3><p>Phone number formatting does not verify whether a number is active, belongs to a person or is registered with a particular service.</p>
+  <h3>Calculations</h3><p>Calculators provide mathematical results based on user input and do not constitute financial or business advice.</p>
+  <h3>Files</h3><p>Always keep a backup of important files before processing data.</p>`]
+ },
+ contact:{
+  id:["Hubungi Kami",
+  `<p>Kami terbuka terhadap saran, laporan kesalahan dan masukan untuk meningkatkan SERBATOOLS.</p>
+  <h3>Email Pengelola</h3><p>Ganti alamat email berikut dengan email resmi milikmu sebelum website dipublikasikan:</p><p><a href="mailto:GANTI_EMAIL_KAMU">GANTI_EMAIL_KAMU</a></p>
+  <p class="notice">Penting: edit alamat email pada kode halaman ini sebelum digunakan sebagai kontak resmi.</p>`],
+  en:["Contact Us",
+  `<p>We welcome suggestions, bug reports and feedback to improve SERBATOOLS.</p>
+  <h3>Website Operator Email</h3><p>Replace the following placeholder with your actual email address before publishing:</p><p><a href="mailto:GANTI_EMAIL_KAMU">GANTI_EMAIL_KAMU</a></p>
+  <p class="notice">Important: replace the placeholder with your real contact email.</p>`]
+ }
+};
+function openInfo(key){
+ document.getElementById("hero").style.display="none";
+ document.getElementById("tools").style.display="none";
+ const panel=document.getElementById("panel");panel.style.display="block";
+ const item=info[key][language];
+ document.getElementById("content").innerHTML=
+ `<h2>${item[0]}</h2><div class="info-content">${item[1]}</div>`;
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+renderCategories();renderTools();
 </script>
-
 </body>
 </html>
